@@ -1,0 +1,68 @@
+Expense Category,Item,Monthly (Small),Annual (Small),Monthly (Medium),Annual (Medium),Notes
+LABOR COSTS,,,,,,
+,Farm Manager,25000,300000,40000,480000,Experienced agricultural graduate
+,Nursery Supervisor,18000,216000,25000,300000,Skilled in propagation
+,Field Workers (2-4),32000,384000,96000,1152000,₹400-500 per day
+,Seasonal Labor,10000,120000,30000,360000,During peak harvest
+,Security Guard,12000,144000,15000,180000,Night watchman
+,Subtotal Labor,97000,1164000,206000,2472000,
+,,,,,,
+INPUT COSTS,,,,,,
+,Seeds & Planting Material,20000,240000,80000,960000,Regular replenishment
+,Fertilizers,15000,180000,60000,720000,NPK organic manure
+,Pesticides & Fungicides,8000,96000,30000,360000,IPM approach
+,Potting Mix & Growing Media,10000,120000,40000,480000,Cocopeat perlite vermiculite
+,Packaging Materials,8000,96000,30000,360000,Boxes trays polybags
+,Subtotal Inputs,61000,732000,240000,2880000,
+,,,,,,
+UTILITIES,,,,,,
+,Electricity,8000,96000,25000,300000,Pumps equipment
+,Water Charges,2000,24000,8000,96000,If not own source
+,Fuel (Diesel/Petrol),5000,60000,20000,240000,Machinery transport
+,Internet & Phone,1500,18000,3000,36000,Farm connectivity
+,Subtotal Utilities,16500,198000,56000,672000,
+,,,,,,
+MAINTENANCE,,,,,,
+,Equipment Maintenance,5000,60000,15000,180000,Regular servicing
+,Infrastructure Repair,3000,36000,10000,120000,Polyhouse nets etc
+,Vehicle Maintenance,2000,24000,8000,96000,Transport vehicle
+,Subtotal Maintenance,10000,120000,33000,396000,
+,,,,,,
+ADMINISTRATIVE,,,,,,
+,Insurance,3000,36000,10000,120000,Crop and asset insurance
+,Licenses & Permits,1000,12000,3000,36000,Annual renewals
+,Accounting & Legal,2000,24000,5000,60000,Professional services
+,Bank Charges,500,6000,2000,24000,Transaction fees
+,Office Supplies,1000,12000,3000,36000,Stationery printing
+,Subtotal Administrative,7500,90000,23000,276000,
+,,,,,,
+MARKETING & SALES,,,,,,
+,Digital Marketing,5000,60000,15000,180000,Social media ads website
+,Market Transportation,8000,96000,25000,300000,Delivery to markets
+,Commission (if any),10000,120000,40000,480000,Agent/platform fees
+,Branding & Promotion,3000,36000,10000,120000,Signage materials events
+,Subtotal Marketing,26000,312000,90000,1080000,
+,,,,,,
+TECHNOLOGY,,,,,,
+,Software Subscriptions,2000,24000,5000,60000,Farm management apps
+,IoT Data Plans,1000,12000,3000,36000,Sensor connectivity
+,Tech Support,1000,12000,3000,36000,Maintenance support
+,Subtotal Technology,4000,48000,11000,132000,
+,,,,,,
+MONTHLY OPERATING COST SUMMARY,,,,,,
+,Labor,97000,,206000,,
+,Inputs,61000,,240000,,
+,Utilities,16500,,56000,,
+,Maintenance,10000,,33000,,
+,Administrative,7500,,23000,,
+,Marketing,26000,,90000,,
+,Technology,4000,,11000,,
+,TOTAL MONTHLY,222000,,659000,,
+,,,,,,
+ANNUAL OPERATING COST SUMMARY,,,,,,
+,Small Scale,,,2664000,,(₹26.64 Lakhs)
+,Medium Scale,,,7908000,,(₹79.08 Lakhs)
+,,,,,,
+COST PER ACRE (Annual),,,,,,
+,Small Scale (2 acres),,,1332000,,(₹13.32 Lakhs per acre)
+,Medium Scale (10 acres),,,790800,,(₹7.91 Lakhs per acre - economies of scale)

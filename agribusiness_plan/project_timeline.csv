@@ -1,0 +1,88 @@
+Phase,Month,Activity,Estimated Cost (₹),Status,Dependencies,Deliverable
+PHASE 1: PLANNING & SETUP,,,,,,,
+,Month 1,Business Registration & Licenses,25000,Pending,None,Company/Firm registration
+,Month 1,Site Selection & Survey,15000,Pending,None,Finalized location
+,Month 1,Soil & Water Testing,10000,Pending,Site selection,Test reports
+,Month 1,Detailed Project Report (DPR),30000,Pending,All above,Bank-ready DPR
+,Month 1,Bank Loan Application,5000,Pending,DPR,Loan sanction
+,Month 1-2,Land Lease/Purchase Agreement,150000,Pending,Site selection,Legal documents
+Subtotal Phase 1,,,,235000,,,
+,,,,,,,,
+PHASE 2: INFRASTRUCTURE,,,,,,,
+,Month 2,Land Clearing & Leveling,50000,Pending,Land agreement,Prepared land
+,Month 2,Fencing & Boundary,50000,Pending,Land clearing,Secured perimeter
+,Month 2-3,Bore Well / Water Source,150000,Pending,Land ready,Water availability
+,Month 2-3,Electricity Connection,30000,Pending,Land agreement,Power supply
+,Month 3,Storage Shed Construction,75000,Pending,Land clearing,Storage facility
+,Month 3-4,Polyhouse Construction,250000,Pending,Land ready,Protected cultivation area
+,Month 3-4,Shade Net Installation,80000,Pending,Land ready,Nursery shade area
+,Month 4,Irrigation System Installation,120000,Pending,Water source,Drip & sprinkler ready
+Subtotal Phase 2,,,,805000,,,
+,,,,,,,,
+PHASE 3: NURSERY SETUP,,,,,,,
+,Month 4,Nursery Beds Preparation,25000,Pending,Infrastructure,Raised beds ready
+,Month 4,Misting System Installation,40000,Pending,Irrigation,Automated misting
+,Month 4-5,Germination Chamber Setup,50000,Pending,Electricity,Temperature controlled unit
+,Month 5,Procurement of Trays & Pots,40000,Pending,Nursery beds,Growing containers
+,Month 5,Mother Plant Procurement,50000,Pending,Nursery ready,Stock plants
+,Month 5,Initial Seed Purchase,30000,Pending,Germination chamber,Certified seeds
+,Month 5-6,First Batch Sowing,20000,Pending,All nursery setup,Seedlings started
+Subtotal Phase 3,,,,255000,,,
+,,,,,,,,
+PHASE 4: FARM PREPARATION,,,,,,,
+,Month 4,Equipment Purchase - Tiller,150000,Pending,Land ready,Power tiller
+,Month 4-5,Land Preparation - Tilling,20000,Pending,Tiller purchase,Tilled soil
+,Month 5,Bed Formation & Mulching,30000,Pending,Tilling,Raised beds with mulch
+,Month 5,Fertigation System Setup,60000,Pending,Irrigation,Nutrient delivery system
+,Month 5-6,Organic Input Preparation,15000,Pending,None,Compost vermicompost
+,Month 6,First Crop Transplanting,25000,Pending,Seedlings ready,Crops in field
+Subtotal Phase 4,,,,300000,,,
+,,,,,,,,
+PHASE 5: TECHNOLOGY INTEGRATION,,,,,,,
+,Month 3,Computer & Software Setup,42000,Pending,Office ready,Management system
+,Month 4,IoT Sensors Installation,50000,Pending,Infrastructure,Connected sensors
+,Month 4,CCTV & Security Setup,25000,Pending,Electricity,Security system
+,Month 5,Farm Management App Config,12000,Pending,Computer setup,Digital records
+,Month 5,Weather Station Setup,15000,Pending,Infrastructure,Weather monitoring
+Subtotal Phase 5,,,,144000,,,
+,,,,,,,,
+PHASE 6: TEAM & OPERATIONS,,,,,,,
+,Month 3,Hire Farm Manager,25000,Pending,Office ready,Key hire
+,Month 4,Hire Nursery Supervisor,18000,Pending,Nursery construction,Skilled staff
+,Month 5,Hire Field Workers,32000,Pending,Farm preparation,Labor team
+,Month 5,Staff Training Program,20000,Pending,All staff hired,Trained team
+,Month 6,SOP Documentation,10000,Pending,Training,Process documents
+Subtotal Phase 6,,,,105000,,,
+,,,,,,,,
+PHASE 7: MARKETING & SALES,,,,,,,
+,Month 4,Brand Development,30000,Pending,Business registration,Logo packaging design
+,Month 5,Website Development,25000,Pending,Branding,Online presence
+,Month 5,Social Media Setup,5000,Pending,Branding,Marketing channels
+,Month 6,Market Tie-ups,10000,Pending,Product samples,Buyer agreements
+,Month 6,Launch Marketing Campaign,30000,Pending,All above,Market awareness
+Subtotal Phase 6,,,,100000,,,
+,,,,,,,,
+PHASE 8: PRODUCTION & SALES,,,,,,,
+,Month 6-7,First Nursery Sales,0,Pending,Seedlings ready,Revenue starts
+,Month 7-8,First Vegetable Harvest,0,Pending,Crop maturity,Fresh produce sales
+,Month 8+,Scale-up Operations,ongoing,Pending,Successful launch,Growth phase
+,Month 12,Year 1 Review & Planning,0,Pending,12 months operation,Strategy for Year 2
+,,,,,,,,
+MILESTONE SUMMARY,,,,,,,,
+,Month 3,Infrastructure 50% Complete,,Milestone,,
+,Month 5,Nursery Operational,,Milestone,,
+,Month 6,First Revenue Generated,,Milestone,,
+,Month 8,Farm Fully Operational,,Milestone,,
+,Month 12,Break-even Analysis,,Milestone,,
+,Month 18-24,Investment Recovery Target,,Milestone,,
+,,,,,,,,
+TOTAL PHASE-WISE INVESTMENT,,,,,,,,
+,Phase 1 - Planning,235000,,,,,
+,Phase 2 - Infrastructure,805000,,,,,
+,Phase 3 - Nursery,255000,,,,,
+,Phase 4 - Farm,300000,,,,,
+,Phase 5 - Technology,144000,,,,,
+,Phase 6 - Team (Monthly),105000,,,,,
+,Phase 7 - Marketing,100000,,,,,
+,Working Capital Buffer,500000,,,,,
+,TOTAL SETUP COST,2444000,,,,,
