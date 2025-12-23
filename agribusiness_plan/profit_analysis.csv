@@ -1,0 +1,102 @@
+PROFIT & LOSS ANALYSIS,Small Scale (2 Acres),Medium Scale (10 Acres),Notes
+,,,,
+YEAR 1 ANALYSIS,,,,
+Gross Revenue,3330000,13341600,60% capacity utilization
+Less: Operating Costs,2664000,7908000,Full year operations
+Gross Profit,666000,5433600,
+Less: Depreciation,278700,1047100,10% of fixed assets
+Less: Interest (if loan @12%),167220,628260,On 50% borrowed capital
+Net Profit Before Tax,220080,3758240,
+Tax (Assuming exemptions),0,0,Agriculture income exempt
+NET PROFIT YEAR 1,220080,3758240,
+Net Profit Margin,6.6%,28.2%,
+,,,,
+YEAR 2 ANALYSIS,,,,
+Gross Revenue,4440000,17788800,80% capacity utilization
+Less: Operating Costs,2797200,8303400,5% inflation adjustment
+Gross Profit,1642800,9485400,
+Less: Depreciation,278700,1047100,10% of fixed assets
+Less: Interest,139350,523550,Reduced principal
+Net Profit Before Tax,1224750,7914750,
+NET PROFIT YEAR 2,1224750,7914750,
+Net Profit Margin,27.6%,44.5%,
+,,,,
+YEAR 3 ANALYSIS,,,,
+Gross Revenue,5550000,22236000,100% capacity utilization
+Less: Operating Costs,2937060,8718570,5% inflation
+Gross Profit,2612940,13517430,
+Less: Depreciation,278700,1047100,
+Less: Interest,111480,418840,Further reduced
+Net Profit Before Tax,2222760,12051490,
+NET PROFIT YEAR 3,2222760,12051490,
+Net Profit Margin,40.1%,54.2%,
+,,,,
+YEAR 4+ ANALYSIS (Steady State),,,,
+Gross Revenue,6105000,24459600,110% with expansion
+Less: Operating Costs,3083913,9154499,5% inflation
+Gross Profit,3021087,15305101,
+Less: Depreciation,278700,1047100,
+Less: Interest,83610,314130,Minimal outstanding
+Net Profit Before Tax,2658777,13943871,
+NET PROFIT YEAR 4+,2658777,13943871,
+Net Profit Margin,43.5%,57.0%,
+,,,,
+,,,,
+BREAK-EVEN ANALYSIS,,,,
+,,,,
+Fixed Costs (Annual),,,,
+Depreciation,278700,1047100,
+Interest,167220,628260,Year 1 rate
+Fixed Labor,564000,960000,Manager + Supervisor
+Fixed Overheads,138000,408000,Admin + basic utilities
+Total Fixed Costs,1147920,3043360,
+,,,,
+Variable Costs (per ₹100 revenue),,,,
+Input costs,22,22,Seeds fertilizers etc
+Variable labor,18,15,Field workers seasonal
+Marketing,9,8,Transport commission
+Packaging,3,3,Materials
+Total Variable Cost %,52%,48%,
+,,,,
+Contribution Margin,48%,52%,Revenue - Variable costs
+,,,,
+Break-Even Revenue,2391500,5852615,Fixed Costs ÷ Contribution Margin
+Break-Even as % of Year 1 Revenue,72%,44%,
+,,,,
+MONTHS TO BREAK-EVEN,,,,
+Year 1 Monthly Revenue,277500,1111800,
+Fixed + Variable Monthly Costs,222000,659000,
+Monthly Surplus,55500,452800,
+Initial Investment,2787000,10471000,
+Months to Recover Investment,50,23,Approximate
+,,,,
+,,,,
+CASH FLOW SUMMARY,,,,
+,,,,
+Year 0 (Investment),-2787000,-10471000,Initial outflow
+Year 1 Net Cash Flow,498780,4805340,Profit + Depreciation
+Year 2 Net Cash Flow,1503450,8961850,
+Year 3 Net Cash Flow,2501460,13098590,
+Year 4 Net Cash Flow,2937477,14990971,
+,,,,
+Cumulative Cash Flow,,,,
+End of Year 1,-2288220,-5665660,
+End of Year 2,-784770,3296190,MEDIUM BREAKS EVEN
+End of Year 3,1716690,16394780,SMALL BREAKS EVEN
+End of Year 4,4654167,31385751,
+,,,,
+RETURN ON INVESTMENT (ROI),,,,
+3-Year Average ROI,47.7%,75.5%,
+5-Year Projected ROI,89.2%,142.3%,
+Internal Rate of Return (IRR),38%,67%,Approximate
+,,,,
+,,,,
+KEY FINANCIAL RATIOS,,,,
+,,,,
+,Year 1,Year 3,Notes
+Gross Margin (Small),20.0%,47.1%,
+Gross Margin (Medium),40.7%,60.8%,
+Operating Margin (Small),6.6%,40.1%,
+Operating Margin (Medium),28.2%,54.2%,
+Asset Turnover (Small),1.19,1.99,Revenue ÷ Assets
+Asset Turnover (Medium),1.27,2.12,

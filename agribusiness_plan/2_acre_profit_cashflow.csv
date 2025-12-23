@@ -1,0 +1,140 @@
+2 ACRE FARM - PROFIT & CASH FLOW ANALYSIS (INR),,,,,
+,,,,,
+OPERATING COSTS (MONTHLY),,,,,
+Category,Item,Monthly (₹),Annual (₹),Notes,
+LABOR,,,,, 
+,Farm Manager,30000,360000,Agricultural graduate with experience,
+,Nursery Helper,15000,180000,Skilled in propagation,
+,Field Workers (2),24000,288000,₹400/day x 2 workers x 30 days,
+,Seasonal/Casual Labor,10000,120000,Peak season additional hands,
+,Labor Subtotal,79000,948000,,
+,,,,, 
+INPUTS,,,,,
+,Seeds & Planting Material,15000,180000,Monthly replenishment,
+,Fertilizers (Chemical),8000,96000,NPK micronutrients,
+,Organic Manures,5000,60000,FYM vermicompost,
+,Pesticides & Fungicides,4000,48000,IPM based,
+,Potting Mix & Media,8000,96000,Cocopeat perlite etc,
+,Packaging Materials,6000,72000,Boxes trays polybags,
+,Input Subtotal,46000,552000,,
+,,,,, 
+UTILITIES,,,,,
+,Electricity,8000,96000,Pumps polyhouse equipment,
+,Water (if applicable),1000,12000,Municipal if bore fails,
+,Fuel (Petrol/Diesel),4000,48000,Tiller transport,
+,Internet & Phone,1500,18000,Connectivity,
+,Utilities Subtotal,14500,174000,,
+,,,,, 
+MAINTENANCE,,,,,
+,Equipment Maintenance,4000,48000,Regular servicing,
+,Polyhouse Maintenance,5000,60000,Film repairs etc,
+,Infrastructure Repair,2000,24000,General upkeep,
+,Maintenance Subtotal,11000,132000,,
+,,,,, 
+MARKETING & ADMIN,,,,,
+,Transport to Market,8000,96000,Vehicle fuel tolls,
+,Market Commission,15000,180000,If selling through agents,
+,Digital Marketing,3000,36000,Social media website,
+,Packaging & Branding,4000,48000,Labels boxes,
+,Insurance,2500,30000,Crop & asset insurance,
+,Miscellaneous,5000,60000,Contingency,
+,Marketing & Admin Subtotal,37500,450000,,
+,,,,, 
+TOTAL MONTHLY OPERATING COST,188000,2256000,,, 
+,,,,, 
+,,,,, 
+PROFIT & LOSS STATEMENT,,,,,
+,Year 1,Year 2,Year 3,Year 4,Year 5
+REVENUE,,,,, 
+Gross Revenue (Conservative 70%),4974000,5436000,5980000,6280000,6580000
+,,,,, 
+COSTS,,,,, 
+Operating Costs,2256000,2368800,2487240,2611600,2742180
+Depreciation (10% of fixed assets),358000,358000,358000,358000,358000
+Interest on Loan (12% on ₹25L),300000,250000,200000,150000,100000
+Total Costs,2914000,2976800,3045240,3119600,3200180
+,,,,, 
+PROFIT,,,,, 
+Net Profit Before Tax,2060000,2459200,2934760,3160400,3379820
+Tax (Agriculture Exempt),0,0,0,0,0
+NET PROFIT,2060000,2459200,2934760,3160400,3379820
+,,,,, 
+Net Profit Margin,41.4%,45.2%,49.1%,50.3%,51.4%
+,,,,, 
+NET PROFIT IN LAKHS,₹20.60,₹24.59,₹29.35,₹31.60,₹33.80
+,,,,, 
+,,,,, 
+CASH FLOW STATEMENT,,,,,
+,Year 0,Year 1,Year 2,Year 3,Year 4,Year 5
+Opening Cash,0,-3718500,-1300500,1516700,4809460,8327860
+,,,,, 
+Cash Inflows,,,,, 
+Own Investment,1200000,0,0,0,0,0
+Bank Loan Disbursement,2500000,0,0,0,0,0
+Government Subsidy,0,500000,0,0,0,0
+Revenue from Operations,0,4974000,5436000,5980000,6280000,6580000
+Total Inflows,3700000,5474000,5436000,5980000,6280000,6580000
+,,,,, 
+Cash Outflows,,,,, 
+Capital Investment,3718500,0,150000,0,200000,0
+Operating Costs,0,2256000,2368800,2487240,2611600,2742180
+Loan Repayment (Principal),0,500000,500000,500000,500000,500000
+Interest Payment,0,300000,250000,200000,150000,100000
+Total Outflows,3718500,3056000,3268800,3187240,3461600,3342180
+,,,,, 
+Net Cash Flow,-18500,2418000,2167200,2792760,2818400,3237820
+,,,,, 
+Closing Cash,-18500,2399500,4566700,7359460,10177860,13415680
+,,,,, 
+Cumulative Investment Recovery,,2399500,4566700,7359460,10177860,13415680
+Initial Investment,3718500,,,,, 
+PAYBACK ACHIEVED,,,Year 2,Month 7,,, 
+,,,,, 
+,,,,, 
+BREAK-EVEN ANALYSIS,,,,,
+,,,,, 
+Fixed Costs (Annual),,,,,
+Depreciation,358000,,,,
+Interest,300000,,,,
+Fixed Labor (Manager),360000,,,,
+Insurance & Fixed Overheads,100000,,,,
+Total Fixed Costs,1118000,,,,
+,,,,, 
+Variable Cost Ratio,45%,of revenue,,,
+Contribution Margin,55%,,,, 
+,,,,, 
+Break-Even Revenue,2032727,per year,,,
+Break-Even per Month,169394,,,,
+,,,,, 
+Current Monthly Revenue (Avg),414500,,,,
+Margin of Safety,145%,Above break-even,,,
+,,,,, 
+,,,,, 
+RETURN ON INVESTMENT,,,,,
+,,,,, 
+Total Investment,3718500,,,,
+5-Year Cumulative Profit,11994180,,,,
+5-Year ROI,323%,,,,
+Annualized ROI,64.5%,,,,
+,,,,, 
+Internal Rate of Return (IRR),58%,Approximate,,,
+Net Present Value (NPV @12%),₹62.5 Lakhs,,,, 
+,,,,, 
+,,,,, 
+MONTHLY CASH FLOW (YEAR 1),,,,,
+Month,Revenue,Operating Cost,Net Cash,Cumulative,Status
+Month 1,200000,188000,12000,-3706500,Setup Phase
+Month 2,300000,188000,112000,-3594500,Early Production
+Month 3,350000,188000,162000,-3432500,Ramping Up
+Month 4,400000,188000,212000,-3220500,Growing
+Month 5,380000,188000,192000,-3028500,Growing
+Month 6,420000,188000,232000,-2796500,Stable
+Month 7,480000,188000,292000,-2504500,Peak Season
+Month 8,500000,188000,312000,-2192500,Peak Season
+Month 9,520000,188000,332000,-1860500,Peak Season
+Month 10,510000,188000,322000,-1538500,High Season
+Month 11,480000,188000,292000,-1246500,Good Season
+Month 12,434000,188000,246000,-1000500,Year End
+,,,,, 
+Year 1 Total,4974000,2256000,2718000,-1000500,
+Year 1 Net (after loan payment),,,1918000,,After ₹800000 loan+interest

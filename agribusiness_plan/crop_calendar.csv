@@ -1,0 +1,53 @@
+Crop,Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec,Cycle (Days),Yield/Acre (Kg),Price/Kg (₹),Revenue/Acre (₹)
+VEGETABLES - POLYHOUSE,,,,,,,,,,,,,,,,
+Tomato,H,S/T,G,G,H,S/T,G,G,H,S/T,G,G,90-120,40000,40,1600000
+Capsicum (Colored),S/T,G,G,H,H,S/T,G,G,H,H,S/T,G,90-120,25000,80,2000000
+Cucumber,S/T,G,H,H,S/T,G,H,H,S/T,G,H,H,45-60,35000,30,1050000
+Cherry Tomato,S/T,G,G,H,S/T,G,G,H,S/T,G,G,H,75-90,15000,100,1500000
+,,,,,,,,,,,,,,,,
+VEGETABLES - OPEN FIELD,,,,,,,,,,,,,,,,
+Brinjal,S/T,G,H,H,R,S/T,G,H,H,R,S/T,G,90-150,20000,25,500000
+Chilli (Green),R,S/T,G,H,H,H,R,S/T,G,H,H,H,90-120,8000,35,280000
+Okra,R,R,S,G,H,H,R,R,S,G,H,H,45-60,8000,30,240000
+Bottle Gourd,R,S,G,H,H,R,R,S,G,H,H,R,60-75,25000,20,500000
+Bitter Gourd,R,S,G,H,H,R,R,S,G,H,H,R,55-70,12000,40,480000
+Beans (French),R,S,G,H,R,R,R,S,G,H,R,R,50-60,6000,50,300000
+,,,,,,,,,,,,,,,,
+LEAFY VEGETABLES,,,,,,,,,,,,,,,,
+Spinach,S,H,R,R,R,R,S,H,S,H,S,H,30-40,8000,40,320000
+Methi (Fenugreek),S,H,R,R,R,R,S,H,S,H,S,H,25-30,5000,50,250000
+Coriander,S,H,H,R,R,R,S,H,H,S,H,H,30-40,4000,60,240000
+Lettuce,S,H,R,R,R,R,R,S,H,H,S,H,45-60,6000,80,480000
+,,,,,,,,,,,,,,,,
+FRUITS,,,,,,,,,,,,,,,,
+Papaya,P,G,G,G,G,H,H,H,H,H,H,H,270-300,40000,30,1200000
+Banana,P,G,G,G,G,G,G,G,H,H,H,H,300-360,25000,30,750000
+Watermelon,R,S,G,H,H,R,R,R,R,R,R,R,80-100,30000,15,450000
+Muskmelon,R,S,G,H,H,R,R,R,R,R,R,R,75-90,15000,25,375000
+,,,,,,,,,,,,,,,,
+NURSERY ACTIVITIES,,,,,,,,,,,,,,,,
+Veg Seedlings,P,P,P,P,P,P,P,P,P,P,P,P,21-35,NA,NA,NA
+Fruit Saplings,P,P,P,G,G,G,G,P,P,P,G,G,90-365,NA,NA,NA
+Flower Plants,P,P,P,P,P,P,P,P,P,P,P,P,30-90,NA,NA,NA
+Ornamental,P,P,P,P,P,P,P,P,P,P,P,P,60-180,NA,NA,NA
+,,,,,,,,,,,,,,,,
+LEGEND,,,,,,,,,,,,,,,,
+S,Sowing/Seeding,,,,,,,,,,,,,,,
+T,Transplanting,,,,,,,,,,,,,,,
+G,Growth/Vegetative,,,,,,,,,,,,,,,
+H,Harvesting,,,,,,,,,,,,,,,
+P,Propagation (Nursery),,,,,,,,,,,,,,,
+R,Rest/Not Suitable,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+HIGH VALUE CROPS FOCUS,,,,,,,,,,,,,,,,
+Priority 1,Colored Capsicum,High margins year-round in polyhouse,,,,,,,,,,,,,,
+Priority 2,Cherry Tomato,Premium pricing urban market,,,,,,,,,,,,,,
+Priority 3,Cucumber,Quick turnaround multiple cycles,,,,,,,,,,,,,,
+Priority 4,Leafy Vegetables,Continuous harvest cash flow,,,,,,,,,,,,,,
+Priority 5,Exotic Vegetables,Niche market high margins,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+INTERCROPPING SUGGESTIONS,,,,,,,,,,,,,,,,
+Main Crop,Intercrop,Benefit,,,,,,,,,,,,,
+Papaya,Vegetables,Income during gestation,,,,,,,,,,,,,,
+Banana,Ginger/Turmeric,Shade tolerance,,,,,,,,,,,,,,
+Fruit Trees,Legumes,Nitrogen fixation,,,,,,,,,,,,,,
